@@ -1,0 +1,1 @@
+For this quick start guide, we will be using AWS. Make sure you have an AWS account setup before continuing.
